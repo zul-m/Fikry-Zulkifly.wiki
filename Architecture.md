@@ -1,5 +1,3 @@
-# Architecture
-
 ## Infrastructure
 
 Two separate Cloudflare deployments, both driven from the same GitHub repository.
